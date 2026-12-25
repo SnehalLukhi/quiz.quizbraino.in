@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs, backups, temp files
+*.log
+*.bak
+*.tmp
+
+# Dependencies / build output
+node_modules/
+dist/
+
+# Archives
+*.zip
+*.rar
